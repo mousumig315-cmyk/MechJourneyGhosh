@@ -1,0 +1,16 @@
+{
+  "name": "mechjourney",
+  "version": "1.0.0",
+  "description": "MechJourney — My B.Tech Mechanical Engineering Journey",
+  "type": "module",
+  "scripts": {
+    "postinstall": "echo 'Dependencies installed successfully'"
+  },
+  "keywords": ["mechjourney", "education", "mechanical-engineering"],
+  "author": "Subham Ghosh",
+  "license": "UNLICENSED",
+  "private": true,
+  "dependencies": {
+    "@vercel/analytics": "^1.4.1"
+  }
+}
